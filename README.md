@@ -42,7 +42,7 @@ You need macOS or Linux, Claude Code, Node 18 or newer, and Codex signed in with
 account (the Codex CLI, or the ChatGPT desktop app, which includes it).
 
 ```bash
-git clone https://github.com/kalex1138-spec/claude-codex-bridge.git cover-my-shift
+git clone https://github.com/kalex1138-spec/cover-my-shift.git
 cd cover-my-shift
 node install.mjs
 ```
